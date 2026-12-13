@@ -1,0 +1,23 @@
+طباعة حقول الشيك | Cheque Field Printer
+نسخة تجريبية محلية 0.2
+
+١. فك ضغط الملف على كمبيوتر وافتح index.html بمتصفح Chrome. لا تحتاج إنترنت ولا حساب. النسخة مختبرة في Chrome على الكمبيوتر. الطباعة من الهاتف غير مختبرة.
+٢. القالب اللي بيظهر أول مرة مثال وهمي 180 × 80 مم، مش قالب بنك. قِس الشيك الأصلي. اضبط حجم الورق وإحداثيات الحقول من الركن العلوي الشمال، بالملليمتر. اسحب الحقول في المعاينة أو حرّكها بالأسهم (Shift + سهم = 0.1 مم). تقدر تحفظ قالب لكل دفتر وإعداد طابعة وتصدّره JSON. اختار اسمًا بدون أرقام حسابات أو معلومات حساسة.
+٣. اضغط «طباعة بروفة وهمية». اطبع على ورق عادي مقصوص لنفس المقاس. في إعدادات الطابعة اختر نفس حجم الورق وActual size أو 100%، وأوقف Fit to page والرؤوس والتذييلات. راجع المعاينة: لازم تكون صفحة واحدة. قِس المسطرة: لازم تكون 50 مم. طابق الورقة مع الشيك الأصلي واضبط المحاذاة واتجاه التغذية. لو الطابعة لا تدعم المقاس أو بتقص الحقول، لا تستخدمها على الشيك. ملفات البروفة المرفقة أمثلة، مش قوالب جاهزة.
+٤. بعد التأكد أن البنك يقبل طباعة الحقول، اكتب بياناتك وراجع الاسم والتاريخ والمبلغ رقمًا وحروفًا في المعاينة. فعّل تأكيد الاختبار واضغط «طباعة الحقول فقط» على شيك أصلي. النسخة لا تطبع شكل الشيك أو التوقيع أو أي بيانات مصرفية. تأكد من متطلبات الصياغة وقواعد البنك قبل الاستخدام.
+
+العملات: الريال القطري (QAR)، الجنيه المصري (EGP)، الريال السعودي (SAR). المبلغ بدون فواصل آلاف، حتى منزلتين عشريتين، والتاريخ ميلادي. يمكن تغيير لغة المبلغ وشكل الأرقام بشكل مستقل. لو النص لا يتسع، زوّد عرض الحقل أو قلّل الخط بدل قص النص. لا تكتب رمز العملة ضمن المبلغ.
+بيانات الشيك تبقى في الصفحة ولا يحفظها البرنامج. القوالب المحلية تحفظ اسم القالب والمقاسات فقط. المتصفح أو نظام الطباعة قد يحتفظ بملفات PDF أو سجل طباعة حسب الإعدادات. امسح البيانات بعد الاستخدام وخذ نسخة JSON احتياطية للقالب.
+لم يختبر على طابعة فعلية، ولا توجد قوالب أو موافقات موثقة من بنوك. إيقاف التصغير وتوافق المقاس يعتمدان على الطابعة وإعداداتها.
+
+ENGLISH
+1. Unzip and open index.html in desktop Chrome. The tool is offline and needs no account. Mobile printing has not been tested.
+2. The 180 × 80 mm starter is fictional, not a bank layout. Measure the actual bank-issued paper and enter the paper size and field coordinates from the top-left, in millimetres. Drag fields in the preview, or use arrow keys after focusing a field (Shift + arrow = 0.1 mm). Save separate layouts for each batch of paper/printer combination. Give templates non-sensitive names. Export JSON for backup.
+3. Use Print fictional proof on plain paper cut to the same size. Select the exact paper size, Actual size (100%), no fit-to-page, and no headers or footers. Check that the preview shows one page and that the printed ruler measures 50 mm. Compare the test to the original for alignment, feed direction and clipping. Stop if the printer does not support the custom size, clips fields, or scales the output; use a supported printer. The attached proofs are fictional examples only.
+4. Confirm that the bank accepts overprinting. Review the payee, Gregorian date, and numeric and written amounts in the preview before you tick the confirmation and use Print fields only on the original paper. No bank design, signatures or account details are generated. Check your bank's rules and wording requirements.
+
+Currencies: QAR (Qatari riyal), EGP (Egyptian pound), SAR (Saudi riyal). Amounts accept up to two decimal places without grouping separators, in Arabic-Indic or Western digits. Amount wording and printed digits can be selected separately. If text won't fit, adjust the box or type size; the tool blocks print rather than truncating.
+Privacy: the app does not store or transmit cheque details. The browser stores template names and measurements only. PDFs you choose to save and print history are controlled by your browser and OS. Clear cheque details after use. Local browser storage can be cleared or unavailable, so keep an exported template backup.
+Limits: no bank-specific layout or approval was verified. No physical printer was tested. The page size and ruler were checked in desktop Chrome PDF output; physical print size and offsets must be calibrated on your own printer.
+
+Reference workflow: https://print-cheques.com/home/home. This independent prototype uses layout controls and a text preview only. It does not include the reference site’s bank artwork, cheque numbers, archive, reports, batch printing, or accounts.
